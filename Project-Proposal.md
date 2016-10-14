@@ -7,7 +7,6 @@
 
 ##Level Design and How to Play: 
 The game consists of four levels.  Each level is a single-screen 2D display with a beginning, exit, various spawned AI’s, and various obstacles.  Obstacles are purely for varied levels and dodging projectiles from enemies. 
-Paragraph locked by Abraham Steenhoek
   
 
 The player has five options: “left”, “right”, “jump”, “crouch”, and “use weapon”.  Left and right moves the character in the respective directions.  Jump makes the character jump in the air and can be used to dodge projectiles from enemies or cross obstacles.  Use Weapon damages AI’s and is what the player uses to remove them from the level in order to progress.  As the weapons change, the execution will still be the same, but different results will occur (ex. Punch – melee function vs. gun – ranged function).  Crouch lowers the character’s elevation for the purpose of dodging ranged projectiles from enemies. 
