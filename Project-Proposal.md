@@ -3,7 +3,9 @@
   
 
 2D “Street Fighter” style level-based brawler.  The player will traverse a series of 2D maps that each represent a level, with the final level being the boss level.  The levels are completed when the player defeats the AI’s that are spawned when the level starts.  The player defeats these enemies with various weapons that “upgrade” as the level progress.   
-Level Design and How to Play: 
+  
+
+##Level Design and How to Play: 
 The game consists of four levels.  Each level is a single-screen 2D display with a beginning, exit, various spawned AI’s, and various obstacles.  Obstacles are purely for varied levels and dodging projectiles from enemies. 
 Paragraph locked by Abraham Steenhoek
   
