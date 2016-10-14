@@ -1,6 +1,6 @@
 Welcome to the 'Jacked wiki!
 
-[Description](Game Description)
+[Proposal](Project Proposal)
   
 
 [Bugs](Bugs) 
