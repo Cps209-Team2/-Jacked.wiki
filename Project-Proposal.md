@@ -1,0 +1,34 @@
+‘Jacked 
+Description: 
+2D “Street Fighter” style level-based brawler.  The player will traverse a series of 2D maps that each represent a level, with the final level being the boss level.  The levels are completed when the player defeats the AI’s that are spawned when the level starts.  The player defeats these enemies with various weapons that “upgrade” as the level progress.   
+Level Design and How to Play: 
+The game consists of four levels.  Each level is a single-screen 2D display with a beginning, exit, various spawned AI’s, and various obstacles.   
+The player has five options: “left”, “right”, “jump”, “crouch”, and “use weapon”.  Left and right moves the character in the respective directions.  Jump makes the character jump in the air and can be used to dodge projectiles from enemies or cross obstacles.  Use Weapon damages AI’s and is what the player uses to remove them from the level in order to progress.  As the weapons change, the execution will still be the same, but different results will occur (ex. Punch – melee function vs. gun – ranged function).  Crouch lowers the character’s elevation for the purpose of dodging ranged projectiles from enemies. 
+The AI’s have the same functions, except for the jumping capabilities on some difficulties and levels and crouching capabilities on all levels.  As each level progresses, the AI’s have a fixed set of upgraded weapons that have different functionalities and interact with the player in different ways (detailed below in level description). 
+The character’s life span is determined with a life-count system and an HP(health points) bar.  The health bar starts at 30, and certain weapons from AI’s will inflict different amounts of damage (5,10,15).  When the character’s HP bar is depleted, a life is lost and the user restarts the current level.  When all three lives are gone, the user must restart from the beginning level. 
+Scoring and Objectives: 
+The main objective is to beat all four levels without dying.  Points are added to the user’s score in three factors: levels completed, time completed, and enemies defeated.  Points from levels are added each time the user completes a level.  Points from time are counted once the user wins the game.  Points from enemies defeated increment every time an enemy dies. 
+ 
+Level difficulties: 
+Easy: Normal enemy generation. 
+Medium: Extra enemies each level and a few upgraded enemies. 
+Hard: Extra enemies each level and enemies of any type spawn on any level.  
+Cheat mode: Player gains invincibility and speed boost.   
+ 
+Grading 
+C-level: 
+The player moves through all 4 levels, each with varying difficulty. 
+Level 1 – enemies without weapons, but with fists 
+Level 2 – enemies with knives 
+Level 3 - enemies with pistols 
+Level 4 (Boss Level) – enemies with pistols and grenades 
+With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level 
+Help screen 
+B-level: 
+Animations and sound for character and AI interactions implemented 
+Animations and sound between levels added 
+Save/Load implemented 
+A-level: 
+Networked for 2 players 
+Bonus: 
+Add support for a controller 
