@@ -20,10 +20,10 @@ The character’s life span is determined with a life-count system and an HP(hea
 The main objective is to beat all four levels without dying.  Points are added to the user’s score in three factors: levels completed, time completed, and enemies defeated.  Points from levels are added each time the user completes a level.  Points from time are counted once the user wins the game.  Points from enemies defeated increment every time an enemy dies. 
  
 ##Level difficulties: 
-Easy: Normal enemy generation. 
-Medium: Extra enemies each level and a few upgraded enemies. 
-Hard: Extra enemies each level and enemies of any type spawn on any level.  
-Cheat mode: Player gains invincibility and speed boost.   
+*Easy: Normal enemy generation. 
+*Medium: Extra enemies each level and a few upgraded enemies. 
+*Hard: Extra enemies each level and enemies of any type spawn on any level.  
+*Cheat mode: Player gains invincibility and speed boost.   
  
 ##Grading 
 ###C-level: 
