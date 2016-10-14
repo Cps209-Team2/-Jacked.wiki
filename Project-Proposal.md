@@ -26,16 +26,30 @@ Cheat mode: Player gains invincibility and speed boost.
  
 ##Grading 
 ###C-level: 
-*The player moves through all 4 levels, each with varying difficulty. 
+*The player moves through all 4 levels, each with varying difficulty.
+  
+ 
 *Level 1 – enemies without weapons, but with fists 
+  
+
 *Level 2 – enemies with knives 
+  
+
 *Level 3 - enemies with pistols 
+  
+
 *Level 4 (Boss Level) – enemies with pistols and grenades 
+  
+
 With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level 
 Help screen 
 ###B-level: 
 *Animations and sound for character and AI interactions implemented 
+  
+
 *Animations and sound between levels added 
+  
+
 *Save/Load implemented 
 ###A-level: 
 *Networked for 2 players 
