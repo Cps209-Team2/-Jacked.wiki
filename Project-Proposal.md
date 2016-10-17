@@ -2,8 +2,8 @@
 ##Description: 
   
 
-2D “Street Fighter” style level-based brawler.  The player will traverse a series of 2D maps that each represent a level, with the final level being the boss level.  The levels are completed when the player defeats the AI’s that are spawned when the level starts.  The player defeats these enemies with various weapons that “upgrade” as the level progress.   
-  
+'Jacked is a 2D level-based, platform style, objective driven game against AI opponents.  The player will traverse a series of 2D maps that each represent a level, with the final level being the "boss" level.  The levels are completed when the player defeats the AI’s that are spawned when the level starts.  The player's objective is to these enemies with various weapons that “upgrade” as the level progress.  The only directions the character can travel are left, right, and up(by jumping) due to the game's nature of non-scrolling platform levels.
+
 
 ##Level Design and How to Play: 
 The game consists of four levels.  Each level is a single-screen 2D display with a beginning, exit, various spawned AI’s, and various obstacles.  Obstacles are purely for varied levels and dodging projectiles from enemies. 
@@ -37,32 +37,30 @@ The main objective is to beat all four levels without dying.  Points are added t
  
 ##Grading 
 ###C-level: 
-* The player moves through all 4 levels, each with varying difficulty.
+* Add high score persistence/display, cheat mode, set difficulty level
   
  
-* Level 1 – enemies without weapons, but with fists 
+* Only 1 map
   
 
-* Level 2 – enemies with knives 
+* Player controls: left, right, weapon (no jump/crouch)
   
 
-* Level 3 - enemies with pistols 
+* Turn-based: Each player action causes movement or attack response of ai(s)
   
 
-* Level 4 (Boss Level) – enemies with pistols and grenades 
-  
+* With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level Help screen 
 
-With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level 
-Help screen 
 ###B-level: 
-* Animations and sound for character and AI interactions implemented 
+* Player controls: add jump/crouch
   
 
-* Animations and sound between levels added 
+* Add Map Level 3: enemies with pistols
   
 
-* Save/Load implemented 
+* Add Animatimation: AI's move/attack independently of player's movements
+
 ###A-level: 
-* Networked for 2 players 
+* Networked for 2 players OR Save/Load and sound
 ###Bonus: 
 * Add support for a controller 
