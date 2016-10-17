@@ -53,7 +53,7 @@ The main objective is to beat all four levels without dying.  Points are added t
 
 * With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level Help screen
 
-* Only base-level enemy type.  No ranged enemies.
+* Only base-level enemy type.  No ranged enemies.  Can only score from defeating enemies.
 
 ###B-level: 
 * Player controls: add jump/crouch
@@ -62,8 +62,9 @@ The main objective is to beat all four levels without dying.  Points are added t
 * Add Map Level 3: enemies with pistols
   
 
-* Add Animatimation: AI's move/attack independently of player's movements
+* Add Animation: AI's move/attack independently of player's movements
 
+* Scoring from timer added
 ###A-level: 
 * Networked for 2 players OR Save/Load and sound
 
