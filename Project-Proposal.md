@@ -48,6 +48,7 @@ The main objective is to beat all four levels without dying.  Points are added t
 
 * Turn-based: Each player action causes movement or attack response of ai(s)
   
+* Implemented character Health Point (HP) system
 
 * With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level Help screen 
 
