@@ -51,7 +51,9 @@ The main objective is to beat all four levels without dying.  Points are added t
   
 * Implemented character Health Point (HP) system
 
-* With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level Help screen 
+* With varying difficulty, each level gains more opponents, and some of them contain the weapon set of the next level Help screen
+
+* Only base-level enemy type.  No ranged enemies.
 
 ###B-level: 
 * Player controls: add jump/crouch
