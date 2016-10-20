@@ -28,6 +28,8 @@
 
 ##Release and Report --Due 11.14
 
+ * Control Support.  
+
  * Networked (If time left in budget.) 
   
  * Save/Load and sound (Focus)
