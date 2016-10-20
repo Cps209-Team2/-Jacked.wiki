@@ -1,12 +1,11 @@
 #Road map for 'Jacked development.  
-
-##Features    
+    
 
 ##Alpha --Due 10.31
 
  * High score persistence/display 
   
- * cheat mode   
+ * Cheat mode   
   
  * Set difficulty level
 
@@ -25,13 +24,11 @@
 
  * Add Animation: AI's move/attack independently of player actions;   
   
- * projectiles 
+ * Projectiles 
 
 ##Release and Report --Due 11.14
-  
-###A level:
 
- * Networked 
+ * Networked (If time left in budget.) 
   
- * Save/Load and sound
+ * Save/Load and sound (Focus)
   
