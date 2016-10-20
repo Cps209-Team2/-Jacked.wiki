@@ -3,7 +3,11 @@
 ##Features  
 ###C level:
 
- * Add high score persistence/display, cheat mode, set difficulty level
+ * High score persistence/display 
+  
+ * cheat mode   
+  
+ * Set difficulty level
 
  * 1 map
 
@@ -18,13 +22,19 @@
 
  * Add Map Level 3: enemies with pistols
 
- * Add Animation: AI's move/attack independently of player actions; projectiles* 
+ * Add Animation: AI's move/attack independently of player actions;   
+  
+ * projectiles 
    
 
 ###A level:
 
- * Networked OR Save/Load and sound
+ * Networked 
   
-##Alpha 
+ * Save/Load and sound
+  
+##Alpha --Due 10.31
 
-##Beta 
+##Beta --Due 11.7
+
+##Release and Report --Due 11.14
