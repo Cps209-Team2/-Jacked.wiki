@@ -3,5 +3,7 @@ Welcome to the 'Jacked wiki!
 [Proposal](Project Proposal)
   
 
-[Bugs](Bugs) 
+[Bugs](Bugs)  
+  
+
 [Road Map](Road Map)
