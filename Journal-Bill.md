@@ -1,1 +1,1 @@
-1.5 hours
+#Total Hours: 1.5 hours
