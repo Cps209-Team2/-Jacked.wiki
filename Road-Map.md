@@ -1,7 +1,8 @@
 #Road map for 'Jacked development.  
 
-##Features  
-###C level:
+##Features    
+
+##Alpha --Due 10.31
 
  * High score persistence/display 
   
@@ -16,7 +17,7 @@
  * Turn-based: Each player action causes movement and/or attack response from AI's*   
   
 
-###B level:
+##Beta --Due 11.7
 
  * Player controls: jump/crouch
 
@@ -25,16 +26,12 @@
  * Add Animation: AI's move/attack independently of player actions;   
   
  * projectiles 
-   
 
+##Release and Report --Due 11.14
+  
 ###A level:
 
  * Networked 
   
  * Save/Load and sound
   
-##Alpha --Due 10.31
-
-##Beta --Due 11.7
-
-##Release and Report --Due 11.14
