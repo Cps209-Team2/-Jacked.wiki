@@ -6,4 +6,6 @@ Welcome to the 'Jacked wiki!
 [Bugs](Bugs)  
   
 
-[Road Map](Road Map)
+[Road Map](Road Map)  
+  
+[Game Model](Game Model)
