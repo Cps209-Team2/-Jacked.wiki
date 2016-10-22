@@ -8,4 +8,4 @@ Welcome to the 'Jacked wiki!
 
 [Road Map](Road Map)  
   
-[Game Model](Game Model)
+[Game Model](GameModel)
