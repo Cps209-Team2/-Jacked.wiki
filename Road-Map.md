@@ -3,34 +3,32 @@
 
 ##Alpha --Due 10.31
 
- * High score persistence/display 
+ * High score persistence/display - Kyle
   
- * Cheat mode   
+ * Cheat mode - Bill
   
- * Set difficulty level
+ * Set difficulty level - Kyle
 
- * 1 map
+ * 1 map - Bill
 
- * Player controls: left, right, weapon (no jump/crouch)
+ * Player controls: left, right, weapon (no jump/crouch) - AJ
 
- * Turn-based: Each player action causes movement and/or attack response from AI's*   
+ * Turn-based: Each player action causes movement and/or attack response from AI's* -AJ
   
 
 ##Beta --Due 11.7
 
- * Player controls: jump/crouch
+ * Player controls: jump/crouch - AJ
 
- * Add Map Level 3: enemies with pistols
+ * Add Map Level 3: enemies with pistols - Bill
 
- * Add Animation: AI's move/attack independently of player actions;   
+ * Add Animation: AI's move/attack independently of player actions - Kyle 
   
- * Projectiles 
+ * Projectiles - Bill
 
 ##Release and Report --Due 11.14
 
- * Control Support.  
-
- * Networked (If time left in budget.) 
+ * Controller Support. (superfluous, will break cross-platform compatibility most likely. Only attempt if time allows) - AJ
   
- * Save/Load and sound (Focus)
+ * Save/Load and sound (Focus) - Kyle and Bill
   
