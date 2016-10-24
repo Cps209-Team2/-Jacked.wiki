@@ -26,9 +26,10 @@
   
  * Projectiles - Bill
 
-##Release and Report --Due 11.14
-
  * Controller Support. (superfluous, will break cross-platform compatibility most likely. Only attempt if time allows) - AJ
   
  * Save/Load and sound (Focus) - Kyle and Bill
   
+
+##Release and Report --Due 11.14
+
