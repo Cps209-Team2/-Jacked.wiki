@@ -1,5 +1,7 @@
 1.5 hrs
 
+1 hr - class time
+
 10/19/16: 2.5 hours - Created stub project
 
 10/22/16: 5 hours
