@@ -6,26 +6,26 @@ level 1
 
 // default level 1 configuration
 
-
+  
 \#Player
 
 // Set player position and weapon
 
 // CSS-style format - colon and comma delimited
 
-
+  
 position:0,0
 
 weapon:fist
 
-
+  
 //#Obstacles
 
 // Record Obstacle positions
 
 // Used for default configuration
 
-
+  
 \#Enemies
 
 $enemy1
