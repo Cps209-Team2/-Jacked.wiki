@@ -1,4 +1,4 @@
-#Jacked
+\#Jacked
 
 level 1
 
@@ -7,7 +7,7 @@ level 1
 // default level 1 configuration
 
 
-#Player
+\#Player
 
 // Set player position and weapon
 
@@ -26,7 +26,7 @@ weapon:fist
 // Used for default configuration
 
 
-#Enemies
+\#Enemies
 
 $enemy1
 
@@ -34,4 +34,4 @@ position:10,10
 
 weapon:fist
 
-* //End of File
+\* //End of File
