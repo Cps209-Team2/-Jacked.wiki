@@ -6,4 +6,10 @@
 
 10/21/16 - 7:30-9:50 PM "Hand-wrote design ideas and started working on graphics and UML"
 
+10/21/16 - 10:50-1:45 PM "Tried to get signals and slots for moving labels to work...couldn't find a solution"
+
 10/23/16 - 8:50-10:00 PM "Tried to work out things for POC, got hung up on errors"
+
+10/23/16 - 11:50-2:15 PM "Got input from keyboard to respond and put a widget on gamewindow for easier parent positioning for labels."
+
+10/24/16 - 5:30-6:45 PM "Kept working with UI, got nowhere.  Ended up screwing up my files so I deleted my working files and re-pulled."
