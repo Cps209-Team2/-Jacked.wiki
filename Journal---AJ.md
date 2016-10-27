@@ -12,4 +12,6 @@
 
 10/23/16 - 11:50-2:15 PM "Got input from keyboard to respond and put a widget on gamewindow for easier parent positioning for labels."
 
-10/24/16 - 5:30-6:45 PM "Kept working with UI, got nowhere.  Ended up screwing up my files so I deleted my working files and re-pulled."
+10/25/16 - 5:30-6:45 PM "Kept working with UI, got nowhere.  Ended up screwing up my files so I deleted my working files and re-pulled."
+
+10/26/16 - 8:00-10:00 PM "Finsihed POC and turned it in just in time :)"
