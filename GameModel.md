@@ -1,1 +1,1 @@
-![](https://github.com/Cps209-Team2/-Jacked/blob/master/ClassDiagram.png)
+![](https://github.com/Cps209-Team2/-Jacked/blob/master/Class_Diagram_UML.png)
