@@ -1,6 +1,6 @@
 #Project Log for Bill Alger.   
 
-###Total Hours: 14.0 hours
+###Total Hours: 19.0 hours
   
 10.13 --7:00 to 8:30:  1.5 hours
   
@@ -16,4 +16,6 @@
 
 10.27 --7:00 to 8:00: 1 hour
 
-10.30 --6:00 to ...
+10.30 --6:00 to 10:00: 4 hours.
+
+10.31 --2:00 to 3:00: 1 hour. 
