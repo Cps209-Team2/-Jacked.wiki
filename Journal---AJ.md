@@ -16,4 +16,8 @@
 
 10/26/16 - 8:00-10:00 PM "Finsihed POC and turned it in just in time :)"
 
-Total: 14.6 hrs
+10/31/16 - 7:30-10:30 PM "Worked more on Alpha, still a long ways to go."
+
+10/31/16 - 11:00-11:30 PM "Tried to work more on collision but didnt get far."
+
+Total: 18 hrs
