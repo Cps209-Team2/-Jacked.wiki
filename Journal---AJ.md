@@ -14,14 +14,16 @@
 
 10/25/16 - 5:30-6:45 PM "Kept working with UI, got nowhere.  Ended up screwing up my files so I deleted my working files and re-pulled."
 
-10/26/16 - 8:00-10:00 PM "Finsihed POC and turned it in just in time :)"
+10/26/16 - 8:00 - 10:00 PM "Finsihed POC and turned it in just in time :)"
 
-10/29/16 - 6:00-7:30 PM "Tried to start collision system."
+10/28/16 - 6:00 - 7:30 PM "Tried to start collision system."
 
-10/30/16 - 9:00 PM - 12:00 AM "Got player synced up to key movements, now to work on collision."
+10/29/16 - 9:00 PM - 12:00 AM "Got player synced up to key movements, now to work on collision."
 
-10/31/16 - 7:30-10:30 PM "Worked more on Alpha, still a long ways to go."
+10/31/16 - 7:30 - 10:30 PM "Worked more on Alpha, still a long ways to go."
 
-10/31/16 - 11:00-12:30 PM "Tried to work more on collision but didnt get far."
+10/31/16 - 11:00 PM - 12:30 AM "Tried to work more on collision but didnt get far."
 
-Total: 20.5 hrs
+10/31/16  - 2:00-3:30 PM "Work day in class.  No progress, but found HUGE memory leak problem."
+
+Total: 22 hrs
