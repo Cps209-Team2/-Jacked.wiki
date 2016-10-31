@@ -22,6 +22,6 @@
 
 10/31/16 - 7:30-10:30 PM "Worked more on Alpha, still a long ways to go."
 
-10/31/16 - 11:00-11:30 PM "Tried to work more on collision but didnt get far."
+10/31/16 - 11:00-12:30 PM "Tried to work more on collision but didnt get far."
 
-Total: 18 hrs
+Total: 20.5 hrs
