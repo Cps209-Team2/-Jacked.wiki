@@ -16,6 +16,10 @@
 
 10/26/16 - 8:00-10:00 PM "Finsihed POC and turned it in just in time :)"
 
+10/29/16 - 6:00-7:30 PM "Tried to start collision system."
+
+10/30/16 - 9:00 PM - 12:00 AM "Got player synced up to key movements, now to work on collision."
+
 10/31/16 - 7:30-10:30 PM "Worked more on Alpha, still a long ways to go."
 
 10/31/16 - 11:00-11:30 PM "Tried to work more on collision but didnt get far."
