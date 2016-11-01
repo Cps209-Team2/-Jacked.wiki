@@ -15,7 +15,7 @@
 
  * Player controls: left, right, weapon (no jump/crouch) - AJ (no weapon) :heavy_check_mark: 
 
- *:star: Turn-based: Each player action causes movement and/or attack response from AI's* -AJ
+ * Turn-based: Each player action causes movement and/or attack response from AI's* -AJ :heavy_check_mark: 
   
 
 ##Beta --Due 11.7
