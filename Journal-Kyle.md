@@ -11,3 +11,11 @@
 10/24/16: 2 hours
 
 10/25/16: 2 hours
+
+10/29/16: 4 hours
+
+10/30/16: 2 hours
+
+10/31/16: 4 hours
+
+###Total: 24 hours
