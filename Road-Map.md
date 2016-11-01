@@ -7,7 +7,7 @@
  
  * High Score display - Kyle
   
- * Cheat mode - Bill :heavy_check_mark: 
+ * Cheat mode - Bill :heavy_check_mark: (sort of)
   
  * Set difficulty level - Kyle
 
