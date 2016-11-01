@@ -3,17 +3,17 @@
 
 ##Alpha --Due 10.31
 
- *:star: High score persistence
+ * High score persistence :heavy_check_mark: 
  
  * High Score display - Kyle
   
- *:star: Cheat mode - Bill
+ * Cheat mode - Bill :heavy_check_mark: 
   
  * Set difficulty level - Kyle
 
- *:star: 1 map - Bill
+ * 1 map - Bill :heavy_check_mark: 
 
- *:star: Player controls: left, right, weapon (no jump/crouch) - AJ (no weapon
+ * Player controls: left, right, weapon (no jump/crouch) - AJ (no weapon) :heavy_check_mark: 
 
  *:star: Turn-based: Each player action causes movement and/or attack response from AI's* -AJ
   
