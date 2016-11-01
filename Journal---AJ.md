@@ -24,6 +24,9 @@
 
 10/31/16 - 11:00 PM - 12:30 AM "Tried to work more on collision but didnt get far."
 
-10/31/16  - 2:00-3:30 PM "Work day in class.  No progress, but found HUGE memory leak problem."
+10/31/16  - 2:00 - 3:30 PM "Work day in class.  No progress, but found HUGE memory leak problem."
 
-Total: 22 hrs
+10/31/16 - 7:00 - 10:00 PM "Final changes before alpha tag.  Got player and enemies to move independently. Very basic collision implemented."
+
+
+Total: 25 hrs
