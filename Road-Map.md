@@ -20,6 +20,8 @@
 
  * Get Widgets working properly - Bill
 
+ * Backgrounds - Bill
+
  * High Score display - Kyle
 
  * High score persistence - Kyle
