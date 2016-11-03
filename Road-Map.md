@@ -3,16 +3,6 @@
 
 ##Alpha --Due 10.31
 
- * High score persistence :heavy_check_mark: 
- 
- * High Score display - Kyle
-  
- * Cheat mode - Bill :heavy_check_mark: (sort of)
-  
- * Set difficulty level - Kyle
-
- * 1 map - Bill :heavy_check_mark: 
-
  * Player controls: left, right, weapon (no jump/crouch) - AJ (no weapon) :heavy_check_mark: 
 
  * Turn-based: Each player action causes movement and/or attack response from AI's* -AJ :heavy_check_mark: 
@@ -20,18 +10,32 @@
 
 ##Beta --Due 11.7
 
- * Player controls: jump/crouch - AJ
+ * Player controls: jump - AJ
 
- * Add Map Level 3: enemies with pistols - Bill
+ * Add Animation: AI's move/attack independently of player actions - AJ
 
- * Add Animation: AI's move/attack independently of player actions - Kyle 
-  
- * Projectiles - Bill
+ * 1 map - Bill 
 
- * Controller Support. (superfluous, will break cross-platform compatibility most likely. Only attempt if time allows) - AJ
+ * Cheat mode - Bill 
+
+ * Get Widgets working properly - Bill
+
+ * High Score display - Kyle
+
+ * High score persistence - Kyle
+
+ * Set difficulty level - Kyle
   
- * Save/Load and sound (Focus) - Kyle and Bill
+ * Save/Load and sound (Focus) - Kyle
   
+##Features NOT implemented in the game by Beta:
+
+  * Controller Support. (superfluous, will break cross-platform compatibility most likely. Only attempt if time allows) - AJ
+  * Projectiles - Bill
+
+  * Add Map Level 3: enemies with pistols - Bill
+
+  * Player movement: crouch - AJ
 
 ##Release and Report --Due 11.14
 
