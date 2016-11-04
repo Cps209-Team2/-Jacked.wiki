@@ -30,6 +30,6 @@
 
 11/3/16 - 12:00 - 3:00 AM "changed model view  little for easier position management.  Tried to get jump working, still couldnt."
 
-11/4/16 - 11:50 - 1:50 AM "finally implemented jump and edited player labels. Modified playerlabel class as well."
+11/4/16 - 12:00 - 1:50 AM "finally implemented jump and edited player labels. Modified playerlabel class as well."
 
 Total: 30 hrs
