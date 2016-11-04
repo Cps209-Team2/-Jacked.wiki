@@ -28,6 +28,8 @@
 
 10/31/16 - 7:00 - 10:00 PM "Final changes before alpha tag.  Got player and enemies to move independently. Very basic collision implemented."
 
-11/3/16 - 12:00 -3:00 AM "changed model view  little for easier position management.  Tried to get jump working, still couldnt."
+11/3/16 - 12:00 - 3:00 AM "changed model view  little for easier position management.  Tried to get jump working, still couldnt."
 
-Total: 28 hrs
+11/4/16 - 11:50 - 1:50 AM "finally implemented jump and edited player labels. Modified playerlabel class as well."
+
+Total: 30 hrs
