@@ -34,4 +34,4 @@
 
 11/4/16 - 8:45-9:45 PM "Added crude player animations"
 
-Total: 30 hrs
+Total: 31 hrs
