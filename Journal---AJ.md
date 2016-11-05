@@ -32,4 +32,6 @@
 
 11/4/16 - 12:00 - 1:50 AM "finally implemented jump and edited player labels. Modified playerlabel class as well."
 
+11/4/16 - 8:45-9:45 PM "Added crude player animations"
+
 Total: 30 hrs
