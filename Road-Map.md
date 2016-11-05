@@ -18,17 +18,15 @@
 
  * Add Animation - AJ
 
- * 1 map - Bill 
-
  * Cheat mode - Bill 
 
  * Get Widgets working properly - Bill
 
  * Backgrounds - Bill
 
- * High Score display - Kyle
+ * High score - Bill
 
- * High score persistence - Kyle
+ * 1 map - Kyle
 
  * Set difficulty level - Kyle
   
@@ -44,4 +42,3 @@
   * Player movement: crouch - AJ
 
 ##Release and Report --Due 11.14
-
