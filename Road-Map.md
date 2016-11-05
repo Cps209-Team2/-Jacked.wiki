@@ -6,13 +6,17 @@
  * Player controls: left, right, weapon (no jump/crouch) - AJ (no weapon) :heavy_check_mark: 
 
  * Turn-based: Each player action causes movement and/or attack response from AI's* -AJ :heavy_check_mark: 
+
+ * AI's move/attack independently of player actions - AJ :heavy_check_mark: 
   
 
 ##Beta --Due 11.7
 
+ * Enhanced collision: Knocking back, weapons - AJ
+
  * Player controls: jump - AJ
 
- * Add Animation: AI's move/attack independently of player actions - AJ
+ * Add Animation - AJ
 
  * 1 map - Bill 
 
