@@ -24,7 +24,7 @@
 
  * Backgrounds - Bill
 
- * High score (FOCUS) - Bill
+ * High score/player scoring (FOCUS) - Bill
 
  * 1 map - Kyle
 
