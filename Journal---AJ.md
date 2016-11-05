@@ -32,8 +32,10 @@
 
 11/4/16 - 12:00 - 1:50 AM "finally implemented jump and edited player labels. Modified playerlabel class as well."
 
-11/4/16 - 8:45-9:45 PM "Added crude player animations"
+11/4/16 - 8:45-9:45 PM "Added crude player animations while on a flight layover."
 
-11/5/16 - 12:30 - 2:00 AM *Refined player walking animations, have yet to add jump animations.  Lacking graphics for it.*
+11/4/16 - 10:15-10:45 PM "Tried to enhance animations on hw plane, could it quite get it to work."
+
+11/5/16 - 12:30 - 2:00 AM "Refined player walking animations, have yet to add jump animations.  Lacking graphics for it."
 
 Total: 31 hrs
