@@ -12,7 +12,7 @@
 
 ##Beta --Due 11.7
 
- * Enhanced collision: Knocking back, weapons - AJ
+ * Enhanced collision: Knocking back, weapons (FOCUS) - AJ
 
  * Player controls: jump - AJ
 
@@ -24,13 +24,13 @@
 
  * Backgrounds - Bill
 
- * High score - Bill
+ * High score (FOCUS) - Bill
 
  * 1 map - Kyle
 
  * Set difficulty level - Kyle
   
- * Save/Load and sound (Focus) - Kyle
+ * Save/Load and sound (FOCUS) - Kyle
   
 ##Features NOT implemented in the game by Beta:
 
