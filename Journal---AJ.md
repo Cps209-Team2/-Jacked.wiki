@@ -34,4 +34,6 @@
 
 11/4/16 - 8:45-9:45 PM "Added crude player animations"
 
+11/5/16 - 12:30 - 2:00 AM *Refined player walking animations, have yet to add jump animations.  Lacking graphics for it.*
+
 Total: 31 hrs
