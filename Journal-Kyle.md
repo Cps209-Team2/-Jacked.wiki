@@ -19,3 +19,7 @@
 10/31/16: 4 hours
 
 ###Total: 24 hours
+
+11/05/16: 2 hours - Worked on Save/Load
+
+11/06/16: 1 hour - Fixed help bugs and improved save/load
