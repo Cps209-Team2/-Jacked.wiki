@@ -40,4 +40,6 @@
 
 11/5-6/16 - (11:00 PM - 1:00 AM) *Added player jump animations, added new player graphics.  New enemy graphics coming soon.  Thought about revamping collision system but didnt have enough time.*
 
-Total: 33 hrs
+11/6/16 - (~3 hrs spread throughout the day from layovers, plane rides, and getting back on campus) *Tried to get player interaction with enemies working with not much success.  Touched base with Kyle and Bill and merged with their code.  Still need to get attacking done.*
+
+Total: 36 hrs
