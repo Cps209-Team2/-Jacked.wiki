@@ -14,9 +14,9 @@
 
  * Enhanced collision: Knocking back, weapons (FOCUS) - AJ
 
- * Player controls: jump - AJ
+ * Player controls: jump - AJ ✔️ 
 
- * Add Animation - AJ
+ * Add Animation - AJ ✔️ 
 
  * Cheat mode - Bill 
 
