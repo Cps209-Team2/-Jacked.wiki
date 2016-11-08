@@ -42,4 +42,6 @@
 
 11/6/16 - (~3 hrs spread throughout the day from layovers, plane rides, and getting back on campus) *Tried to get player interaction with enemies working with not much success.  Touched base with Kyle and Bill and merged with their code.  Still need to get attacking done.*
 
-Total: 36 hrs
+11/7/16 - (6:30 - 10:00 PM) *Worked on finalizing BETA.  Got a lot done, with collision interaction between player and enemy finished.  Rest of my progress is in the milestone report and road map."
+
+Total: 39.5 hrs
