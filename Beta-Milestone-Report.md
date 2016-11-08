@@ -10,8 +10,9 @@ Fixing widget bugs and get buttons functioning properly - AJ/Bill
 
 Load/Save, sort of. (works from unit tests but not when used in game.  Requesting permission to continue this throughout next week) - Kyle
 
-
-
 ##Bugs:
 
 when crouching mid-air, the player hovers in the air until user releases crouch button
+
+Player can get knocked out of the screen by enemies
+
