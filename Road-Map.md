@@ -14,9 +14,9 @@
 
  * Enhanced collision: Knocking back, weapons (FOCUS) - AJ
 
- * Player controls: jump - AJ ✔️ 
+ * Player controls: jump - AJ :heavy_check_mark: 
 
- * Add Animation - AJ ✔️ 
+ * Add Animation - AJ :heavy_check_mark: 
 
  * Cheat mode - Bill 
 
@@ -26,11 +26,11 @@
 
  * High score/player scoring (FOCUS) - Bill
 
- * 1 map - Kyle
+ * 1 map - Kyle :heavy_check_mark:
 
  * Set difficulty level - Kyle
   
- * Save/Load and sound (FOCUS) - Kyle
+ * Save/Load (FOCUS) - Kyle :heavy_check_mark:
   
 ##Features NOT implemented in the game by Beta:
 
@@ -41,4 +41,5 @@
 
   * Player movement: crouch - AJ
 
+  * Sound - Kyle
 ##Release and Report --Due 11.14
