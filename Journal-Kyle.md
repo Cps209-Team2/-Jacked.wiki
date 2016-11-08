@@ -23,3 +23,7 @@
 11/05/16: 2 hours - Worked on Save/Load
 
 11/06/16: 1 hour - Fixed help bugs and improved save/load
+
+11/07/16: 3 hours - Completed save and load
+
+###Total: 30 hours
