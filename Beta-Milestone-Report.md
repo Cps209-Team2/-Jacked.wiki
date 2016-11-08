@@ -4,7 +4,12 @@ Enhanced Collision(player knocked back by enemies, enemies knocked back by playe
 
 Enhanced player movement(jump/crouch) - AJ
 
-Fixing widget bugs and get buttons functioning properly - AJ
+Fixing widget bugs and get buttons functioning properly - AJ/Bill
+
+1 Level(sort of?  not loaded from a file, just a fake level mde from testsing variables) - AJ
+
+Load/Save(not working.  Requesting permission to continue this throughout next week) - Kyle
+
 
 
 ##Bugs:
