@@ -44,4 +44,6 @@
 
 11/7/16 - (6:00 - 10:00 PM) *Worked on finalizing BETA.  Got a lot done, with collision interaction between player and enemy finished.  Rest of my progress is in the milestone report and road map."
 
-Total: 40 hrs
+11/8/16 - (7:00  - 8:00 PM) *Got starting fixes on enemy dying bug*
+
+Total: 41 hrs
