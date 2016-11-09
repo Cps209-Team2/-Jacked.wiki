@@ -12,7 +12,7 @@
 
 ##Beta --Due 11.7
 
- * Enhanced collision: Knocking back, weapons (FOCUS) - AJ
+ * Enhanced collision: Knocking back, weapons (FOCUS) - AJ :heavy_check_mark: 
 
  * Player controls: jump/crouch - AJ :heavy_check_mark: 
 
