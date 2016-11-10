@@ -18,7 +18,7 @@
 
 10/28/16 - (6:00 - 7:30 PM, 1.5 hrs) *Tried to start collision system.*
 
-10/29/16 - (9:00 PM - 12:00 AM, 3 hrs) *Got player synced up to key movements, now to work on collision.*
+10/29/16 - (9:00 PM - 10:30 AM, 1.5 hrs) *Got player synced up to key movements, now to work on collision.*
 
 10/31/16 - (7:30 - 10:30 PM, 3 hrs) *Worked more on Alpha, still a long ways to go.*
 
@@ -28,7 +28,7 @@
 
 10/31/16 - (7:00 - 10:00 PM, 3 hrs) *Final changes before alpha tag.  Got player and enemies to move independently. Very basic collision implemented.*
 
-11/3/16 - (12:00 - 3:00 AM, 3 hrs) *changed model view  little for easier position management.  Tried to get jump working, still couldnt.*
+11/3/16 - (12:00 - 2:00 AM, 2 hrs) *changed model view  little for easier position management.  Tried to get jump working, still couldnt.*
 
 11/4/16 - (12:00 - 1:30 AM, 1.5 hrs) *finally implemented jump and edited player labels. Modified playerlabel class as well.*
 
@@ -36,7 +36,7 @@
 
 11/4/16 - (10:15-10:45 PM, .5 hr) *Tried to enhance animations on hw plane, could it quite get it to work.*
 
-11/5/16 - (12:30 - 2:00 AM, 1.5 hrs) *Refined player walking animations, have yet to add jump animations.  Lacking graphics for it.*
+11/5/16 - (12:30 - 1:30 AM, 1.5 hrs) *Refined player walking animations, have yet to add jump animations.  Lacking graphics for it.*
 
 11/5-6/16 - (11:00 PM - 1:00 AM, 2 hrs) *Added player jump animations, added new player graphics.  New enemy graphics coming soon.  Thought about revamping collision system but didnt have enough time.*
 
@@ -46,4 +46,4 @@
 
 11/8/16 - (7:00  - 8:00 PM, 1 hr) *Got starting fixes on enemy dying bug*
 
-Total: 41 hrs
+Total: 41.25 hrs
