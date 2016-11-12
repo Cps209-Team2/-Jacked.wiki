@@ -46,4 +46,8 @@
 
 11/8/16 - (7:00  - 8:00 PM, 1 hr) *Got starting fixes on enemy dying bug*
 
-Total: 41.25 hrs
+11/10/16 - (8:00-10:00 PM, 2 hrs) *Added hardcoded level feature*
+
+11/11/16 - (11:15-12:00PM, .75 hrs) *Fixed big with player movement being clunky*
+
+Total: 44.0 hrs
