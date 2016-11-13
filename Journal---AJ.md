@@ -50,6 +50,8 @@
 
 11/11/16 - (11:15-12:00PM, .75 hrs) *Fixed big with player movement being clunky*
 
-11/12/16 - (9:00-10:00 AM, 6:00-7:00 PM, 10:30-11:30 PM, 3 hrs) *Worked on bug fixing and tried to 
+11/12/16 - (9:00-10:00 AM, 6:00-7:00 PM, 10:30-11:30 PM, 3 hrs) *Worked on bug fixing with objects not dying correctly.*
+
+11/13/16 - (1:00-2:00 PM) *Solved big merging issue that caused several bugs.*
 
 Total: 47.0 hrs
