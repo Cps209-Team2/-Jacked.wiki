@@ -50,4 +50,6 @@
 
 11/11/16 - (11:15-12:00PM, .75 hrs) *Fixed big with player movement being clunky*
 
-Total: 44.0 hrs
+11/12/16 - (9:00-10:00 AM, 6:00-7:00 PM, 10:30-11:30 PM, 3 hrs) *Worked on bug fixing and tried to 
+
+Total: 47.0 hrs
