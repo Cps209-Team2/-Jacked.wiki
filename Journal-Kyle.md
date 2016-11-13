@@ -27,3 +27,7 @@
 11/07/16: 3.5 hours - Completed save and load
 
 ###Total: 33 hours
+
+11/11/16: 1 hour - Tested File loading
+
+11/12/13: 9 hours - Worked with file loading and working on windows deployment
