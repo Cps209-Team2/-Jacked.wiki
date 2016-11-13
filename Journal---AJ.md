@@ -54,4 +54,4 @@
 
 11/13/16 - (1:00-2:00 PM) *Solved big merging issue that caused several bugs.*
 
-Total: 47.0 hrs
+Total: 48.0 hrs
