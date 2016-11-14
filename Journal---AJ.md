@@ -56,4 +56,6 @@
 
 11/13/16 - (3:45-4:45 PM, 1 hr) *Cleaned up the features I implemented and added comments"
 
-Total: 49.0 hrs
+11/13/16 - (9:30 - 10:30, 11:00-12:00, 2 hrs) *Worked on team program reports, screenshots, and personal report."
+
+Total: 51.0 hrs
