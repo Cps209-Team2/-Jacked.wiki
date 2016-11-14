@@ -40,3 +40,9 @@
   * Sound - Kyle
 
 ##Release and Report --Due 11.14
+
+  * Added player attacking: enemies take damage and enemies damage player - AJ ✔️ 
+
+  * Added Enemy animation: enemies show a different image and pause movement when taking damage - AJ ✔️ 
+
+  * Crouching now hides player from enemies - AJ ✔️ 
