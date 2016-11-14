@@ -45,7 +45,7 @@
 
   * Added Enemy animation: enemies show a different image and pause movement when taking damage - AJ :heavy_check_mark: 
 
-  * Crouching now hides player from enemies - AJ :heavy_check_mark:
+  * Bug Fixing: Crouching now hides player from enemies - AJ :heavy_check_mark:
 
   * Save has form, and the scores save. However, the main world does not save :heavy_check_mark: 
 
