@@ -30,4 +30,10 @@
 
 11/11/16: 1 hour - Tested File loading
 
-11/12/13: 9 hours - Worked with file loading and working on windows deployment
+11/12/16: 9 hours - Worked with file loading and working on windows deployment
+
+11/13/16: 1 hour - Discussed responsibilities and did some code clean up
+
+11/14/16: 3 hours - Prepared reports, code, and executables
+
+##Total: 47 hours
