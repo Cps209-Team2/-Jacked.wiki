@@ -42,7 +42,7 @@
 
 11/6/16 - (~3 hrs spread throughout the day from layovers, plane rides, and getting back on campus) *Tried to get player interaction with enemies working with not much success.  Touched base with Kyle and Bill and merged with their code.  Still need to get attacking done.*
 
-11/7/16 - (6:30 - 10:00 PM, 3.5 hrs) *Worked on finalizing BETA.  Got a lot done, with collision interaction between player and enemy finished.  Rest of my progress is in the milestone report and road map."
+11/7/16 - (6:30 - 10:00 PM, 3.5 hrs) *Worked on finalizing BETA.  Got a lot done, with collision interaction between player and enemy finished.  Rest of my progress is in the milestone report and road map.*
 
 11/8/16 - (7:00  - 8:00 PM, 1 hr) *Got starting fixes on enemy dying bug*
 
@@ -54,8 +54,8 @@
 
 11/13/16 - (1:00-2:00 PM, 1 hr) *Solved big merging issue that caused several bugs.*
 
-11/13/16 - (3:45-4:45 PM, 1 hr) *Cleaned up the features I implemented and added comments"
+11/13/16 - (3:45-4:45 PM, 1 hr) *Cleaned up the features I implemented and added comments*
 
-11/13/16 - (9:30 - 10:30, 11:00-12:00, 2 hrs) *Worked on team program reports, screenshots, and personal report."
+11/13/16 - (9:30 - 10:30, 11:00-12:00, 2 hrs) *Worked on team program reports, screenshots, and personal report.*
 
 Total: 51.0 hrs
