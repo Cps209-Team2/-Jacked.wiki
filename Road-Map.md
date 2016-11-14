@@ -26,7 +26,7 @@
 
  * High score/player scoring (FOCUS) - Bill
 
- * Set difficulty level - Kyle :x:
+ * Set difficulty level - Kyle :x: Although we decided that more enemies is a higher difficulty, but there is no way to select
   
  * Save/Load (1 Map) (FOCUS) - Kyle :heavy_check_mark:
   
